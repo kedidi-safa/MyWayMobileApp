@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "338804372002",
+    "project_id": "mywayscrum",
+    "storage_bucket": "mywayscrum.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338804372002:android:fec6144451f7f409cb907b",
+        "android_client_info": {
+          "package_name": "com.safaemnahouss.ppp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "338804372002-jq7c1j992ih7rhdagvu900rtqagobf1g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBY5b7mpfyuwPnlMTrfGnXDJHQDBjldiY0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "338804372002-jq7c1j992ih7rhdagvu900rtqagobf1g.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
